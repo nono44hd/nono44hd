@@ -48,6 +48,7 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 ## Wie es zusammenhängt
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'darkMode':true,'background':'#0C0A12','mainBkg':'#16121F','primaryColor':'#16121F','primaryTextColor':'#F5F1FB','primaryBorderColor':'#2E2643','secondaryColor':'#1F1A2B','tertiaryColor':'#120F1A','lineColor':'#8B80A8','textColor':'#F5F1FB','clusterBkg':'#120F1A','clusterBorder':'#2E2643','titleColor':'#ABA1C0','edgeLabelBackground':'#16121F','fontFamily':'Inter, Segoe UI, Helvetica, Arial, sans-serif','fontSize':'15px'}}}%%
 flowchart LR
     DEV(["iPhone · iPad · Laptop"]):::geraet
     PCS(["CachyOS · Kali · Windows"]):::geraet
@@ -85,6 +86,8 @@ flowchart LR
     classDef box fill:#1F1A2B,stroke:#2DD4BF,color:#F5F1FB
     classDef akzent fill:#2DD4BF,stroke:#2DD4BF,color:#0C0A12
     classDef geraet fill:#0C0A12,stroke:#F5C451,color:#F5F1FB
+    style LAB fill:#120F1A,stroke:#2E2643,color:#ABA1C0
+    style GH fill:#120F1A,stroke:#2E2643,color:#ABA1C0
 ```
 
 Für die schwere KI-Arbeit legen Root und Sudo einen Auftrag in ihr eigenes Quellen-Repo. Eine Claude-Routine schreibt das Ergebnis zurück, die App holt es ab und prüft es.
@@ -119,15 +122,11 @@ Für die schwere KI-Arbeit legen Root und Sudo einen Auftrag in ihr eigenes Quel
 
 ## Gerade dran
 
-| | |
+| Bereich | Als Nächstes |
 | --- | --- |
 | **Ausbildung** | AP2 vorbereiten, die geht vor |
 | **Sudo** | Prüfrunde und Freigabe für Version 1.0 |
 | **Werkbank** | Neptune 4 auf OpenNept4une, danach die Eigenbau-Drohne |
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nono44hd&show_icons=true&count_private=true&include_all_commits=true&locale=de&bg_color=0C0A12&title_color=2DD4BF&icon_color=F5C451&text_color=F5F1FB&border_color=2E2643&ring_color=2DD4BF" alt="GitHub Stats" />
-  <img height="160" src="https://streak-stats.demolab.com?user=nono44hd&locale=de&background=0C0A12&border=2E2643&stroke=2E2643&ring=2DD4BF&fire=F5C451&currStreakNum=F5F1FB&currStreakLabel=2DD4BF&sideNums=F5F1FB&sideLabels=ABA1C0&dates=6E6390" alt="Streak" />
-</p>
 
 <p align="center"><sub>nono44hd · Azubi FISI · gebaut auf CachyOS</sub></p>
