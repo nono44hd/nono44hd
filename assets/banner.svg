@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Noel, nono44hd. Azubi Fachinformatiker Systemintegration. Homelab, eigene Apps, 3D-Druck.">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1F2630"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <rect width="1280" height="320" rx="16" fill="#0E1116"/>
+  <rect width="1280" height="320" rx="16" fill="url(#dots)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="15" fill="none" stroke="#21262D" stroke-width="2"/>
+
+  <text x="72" y="96" class="mono" font-size="20" fill="#2DD4BF">nono44hd</text>
+  <text x="68" y="172" class="sans" font-size="72" font-weight="800" fill="#E6EDF3" letter-spacing="-1.5">Noel</text>
+  <text x="72" y="218" class="sans" font-size="26" fill="#9DA7B3">Azubi Fachinformatiker Systemintegration</text>
+  <text x="72" y="258" class="sans" font-size="20" fill="#6E7681">Homelab · eigene Apps · 3D-Druck und Elektronik</text>
+
+  <!-- Vier Projekte als Rack-Einschübe -->
+  <g transform="translate(820 64)" class="mono" font-size="17">
+    <rect x="0" y="0" width="380" height="192" rx="12" fill="#11161D" stroke="#21262D" stroke-width="2"/>
+    <g>
+      <rect x="20" y="20" width="340" height="32" rx="6" fill="#161B22"/>
+      <rect x="20" y="20" width="6" height="32" rx="3" fill="#B6F746"/>
+      <text x="40" y="42" fill="#E6EDF3">root</text><text x="340" y="42" text-anchor="end" fill="#6E7681">Lern-App</text>
+      <circle cx="232" cy="36" r="4" fill="#2DD4BF"/>
+    </g>
+    <g transform="translate(0 40)">
+      <rect x="20" y="20" width="340" height="32" rx="6" fill="#161B22"/>
+      <rect x="20" y="20" width="6" height="32" rx="3" fill="#4C8DFF"/>
+      <text x="40" y="42" fill="#E6EDF3">sudo</text><text x="340" y="42" text-anchor="end" fill="#6E7681">Rezepte</text>
+      <circle cx="232" cy="36" r="4" fill="#2DD4BF"/>
+    </g>
+    <g transform="translate(0 80)">
+      <rect x="20" y="20" width="340" height="32" rx="6" fill="#161B22"/>
+      <rect x="20" y="20" width="6" height="32" rx="3" fill="#FF9F43"/>
+      <text x="40" y="42" fill="#E6EDF3">diy-lab</text><text x="340" y="42" text-anchor="end" fill="#6E7681">Werkbank</text>
+      <circle cx="232" cy="36" r="4" fill="#2DD4BF"/>
+    </g>
+    <g transform="translate(0 120)">
+      <rect x="20" y="20" width="340" height="32" rx="6" fill="#161B22"/>
+      <rect x="20" y="20" width="6" height="32" rx="3" fill="#9D7BFF"/>
+      <text x="40" y="42" fill="#E6EDF3">design-standard</text><text x="340" y="42" text-anchor="end" fill="#6E7681">Dotfiles</text>
+      <circle cx="232" cy="36" r="4" fill="#2DD4BF"/>
+    </g>
+  </g>
+</svg>
