@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="140" viewBox="0 0 600 140" role="img" aria-label="Root: Lern-App für die FISI-Abschlussprüfung">
-  <style>.s { font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; } .m { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace; }</style>
-  <rect x="1" y="1" width="598" height="138" rx="12" fill="#0E1116" stroke="#21262D" stroke-width="2"/>
-  <rect x="1" y="1" width="8" height="138" rx="4" fill="#B6F746"/>
-  <text x="36" y="62" class="s" font-size="32" font-weight="700" fill="#E6EDF3">Root</text>
-  <text x="36" y="100" class="s" font-size="19" fill="#9DA7B3">Lern-App für die FISI-Abschlussprüfung</text>
-  <rect x="489.0" y="34" width="81.0" height="32" rx="16" fill="#161B22" stroke="#2DD4BF" stroke-width="1.5"/>
-  <text x="529.5" y="56" class="m" font-size="15" text-anchor="middle" fill="#2DD4BF">v1.5.0</text>
-</svg>

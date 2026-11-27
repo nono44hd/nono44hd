@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Noel, nono44hd: Azubi Fachinformatiker Systemintegration. Homelab, eigene Apps, 3D-Druck und Elektronik.">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#2E2643"/></pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.2"/><stop offset="1" stop-color="#F5C451" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect width="1280" height="400" rx="20" fill="#0C0A12"/>
+  <rect width="1280" height="400" rx="20" fill="url(#dots)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1278" height="398" rx="19" fill="none" stroke="#2E2643" stroke-width="2"/>
+  <text x="72" y="104" class="mono" font-size="22" fill="#ABA1C0">noel@homelab:<tspan fill="#2DD4BF">~</tspan>$ whoami</text>
+  <text x="68" y="196" class="sans" font-size="92" font-weight="800" fill="#F5F1FB" letter-spacing="-2">nono<tspan fill="#2DD4BF">44</tspan>hd</text>
+  <text x="72" y="248" class="sans" font-size="28" fill="#ABA1C0">Azubi Fachinformatiker Systemintegration</text>
+  <g class="mono" font-size="18"><rect x="72" y="292" width="107" height="38" rx="19" fill="#16121F" stroke="#2DD4BF"/><text x="125.5" y="317" text-anchor="middle" fill="#2DD4BF">Homelab</text><rect x="191" y="292" width="151" height="38" rx="19" fill="#16121F" stroke="#F5C451"/><text x="266.5" y="317" text-anchor="middle" fill="#F5C451">Root · Sudo</text><rect x="354" y="292" width="206" height="38" rx="19" fill="#16121F" stroke="#FF7A90"/><text x="457.0" y="317" text-anchor="middle" fill="#FF7A90">3D-Druck · ESP32</text></g>
+  <g transform="translate(850 92)" class="mono" font-size="17"><rect x="0" y="0" width="380" height="214" rx="14" fill="#16121F" stroke="#ABA1C0" stroke-width="3"/><rect x="22" y="22" width="336" height="36" rx="7" fill="#1A1526"/><rect x="22" y="22" width="7" height="36" rx="3.5" fill="#B6F746"/><text x="44" y="46" fill="#F5F1FB">root</text><text x="340" y="46" text-anchor="end" fill="#6E6390">Lern-App</text><circle cx="250" cy="40" r="4.5" fill="#2DD4BF"/><rect x="22" y="68" width="336" height="36" rx="7" fill="#1A1526"/><rect x="22" y="68" width="7" height="36" rx="3.5" fill="#4C8DFF"/><text x="44" y="92" fill="#F5F1FB">sudo</text><text x="340" y="92" text-anchor="end" fill="#6E6390">Rezepte</text><circle cx="250" cy="86" r="4.5" fill="#2DD4BF"/><rect x="22" y="114" width="336" height="36" rx="7" fill="#1A1526"/><rect x="22" y="114" width="7" height="36" rx="3.5" fill="#FF9F43"/><text x="44" y="138" fill="#F5F1FB">diy-lab</text><text x="340" y="138" text-anchor="end" fill="#6E6390">Werkbank</text><circle cx="250" cy="132" r="4.5" fill="#2DD4BF"/><rect x="22" y="160" width="336" height="36" rx="7" fill="#1A1526"/><rect x="22" y="160" width="7" height="36" rx="3.5" fill="#9D7BFF"/><text x="44" y="184" fill="#F5F1FB">design-standard</text><text x="340" y="184" text-anchor="end" fill="#6E6390">Dotfiles</text><circle cx="250" cy="178" r="4.5" fill="#2DD4BF"/></g>
+</svg>
