@@ -48,11 +48,9 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 ## Wie es zusammenhängt
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'darkMode':true,'background':'#0C0A12','mainBkg':'#16121F','primaryColor':'#16121F','primaryTextColor':'#F5F1FB','primaryBorderColor':'#2E2643','secondaryColor':'#1F1A2B','tertiaryColor':'#120F1A','lineColor':'#8B80A8','textColor':'#F5F1FB','clusterBkg':'#120F1A','clusterBorder':'#2E2643','titleColor':'#ABA1C0','edgeLabelBackground':'#16121F','fontFamily':'Inter, Segoe UI, Helvetica, Arial, sans-serif','fontSize':'15px'}}}%%
-flowchart LR
+%%{init: {'theme':'base','themeVariables':{'darkMode':true,'background':'#0C0A12','mainBkg':'#16121F','primaryColor':'#16121F','primaryTextColor':'#F5F1FB','primaryBorderColor':'#2E2643','secondaryColor':'#1F1A2B','tertiaryColor':'#120F1A','lineColor':'#8B80A8','textColor':'#F5F1FB','clusterBkg':'#120F1A','clusterBorder':'#2E2643','titleColor':'#ABA1C0','edgeLabelBackground':'#16121F','fontSize':'16px'}}}%%
+flowchart TB
     DEV(["iPhone · iPad · Laptop"]):::geraet
-    PCS(["CachyOS · Kali · Windows"]):::geraet
-    DS["Design-Standard"]:::ds
 
     subgraph LAB["Homelab · Proxmox"]
         CADDY["Caddy"]:::grau
@@ -77,11 +75,9 @@ flowchart LR
     SUDO <-->|"Videotext ⇄ Rezepte"| SQ
     RQ <--> AI
     SQ <--> AI
-    DS -->|install.sh| PCS
 
     classDef root fill:#16121F,stroke:#B6F746,stroke-width:2px,color:#F5F1FB
     classDef sudo fill:#16121F,stroke:#4C8DFF,stroke-width:2px,color:#F5F1FB
-    classDef ds fill:#16121F,stroke:#9D7BFF,stroke-width:2px,color:#F5F1FB
     classDef grau fill:#16121F,stroke:#2E2643,color:#F5F1FB
     classDef box fill:#1F1A2B,stroke:#2DD4BF,color:#F5F1FB
     classDef akzent fill:#2DD4BF,stroke:#2DD4BF,color:#0C0A12
