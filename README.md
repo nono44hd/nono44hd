@@ -19,12 +19,12 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 
 | | Projekt | Stand | Worum es geht |
 | :---: | --- | --- | --- |
-| <img src="https://img.shields.io/badge/-%20-B6F746?style=flat-square" alt="" /> | [**Root**](https://github.com/nono44hd/Root-Lernapp) | ![v1.5.0](https://img.shields.io/badge/v1.5.0-B6F746?style=flat-square) | Lern-App für die FISI-Abschlussprüfung: Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Probe-AP1 und Probe-AP2 |
-| <img src="https://img.shields.io/badge/-%20-4C8DFF?style=flat-square" alt="" /> | [**Sudo**](https://github.com/nono44hd/Sudo-Kochapp) | ![v0.38.3](https://img.shields.io/badge/v0.38.3-4C8DFF?style=flat-square) | Aus Kochvideos werden Rezepte: Link rein, Rezept raus, mit Vorrat, Kochmodus und Wochenplan |
-| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | [**DIY-Lab**](https://github.com/nono44hd/DIY-Lab) | ![8 Projekte](https://img.shields.io/badge/8_Projekte-FF9F43?style=flat-square) | Werkbank: Neptune 4 mit Klipper, Eigenbau-Drohne mit ESP32, Roboter, KiCad und FreeCAD |
-| <img src="https://img.shields.io/badge/-%20-9D7BFF?style=flat-square" alt="" /> | [**Design-Standard**](https://github.com/nono44hd/Design-Standard) | ![Plasma 6](https://img.shields.io/badge/Plasma_6-9D7BFF?style=flat-square) | Ein Befehl, und jeder Rechner sieht aus wie meiner: KDE Plasma 6 auf CachyOS und Kali, Installer für Windows 11 |
+| <img src="https://img.shields.io/badge/-%20-B6F746?style=flat-square" alt="" /> | **Root** | ![v1.5.0](https://img.shields.io/badge/v1.5.0-B6F746?style=flat-square) | Lern-App für die FISI-Abschlussprüfung: Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Probe-AP1 und Probe-AP2 |
+| <img src="https://img.shields.io/badge/-%20-4C8DFF?style=flat-square" alt="" /> | **Sudo** | ![v0.38.3](https://img.shields.io/badge/v0.38.3-4C8DFF?style=flat-square) | Aus Kochvideos werden Rezepte: Link rein, Rezept raus, mit Vorrat, Kochmodus und Wochenplan |
+| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | **DIY-Lab** | ![8 Projekte](https://img.shields.io/badge/8_Projekte-FF9F43?style=flat-square) | Werkbank: Neptune 4 mit Klipper, Eigenbau-Drohne mit ESP32, Roboter, KiCad und FreeCAD |
+| <img src="https://img.shields.io/badge/-%20-9D7BFF?style=flat-square" alt="" /> | **Design-Standard** | ![Plasma 6](https://img.shields.io/badge/Plasma_6-9D7BFF?style=flat-square) | Ein Befehl, und jeder Rechner sieht aus wie meiner: KDE Plasma 6 auf CachyOS und Kali, Installer für Windows 11 |
 
-<sub>Postfächer der Apps: [Root-Quellen](https://github.com/nono44hd/Root-Quellen) und [Sudo-Quellen](https://github.com/nono44hd/Sudo-Quellen).</sub>
+<sub>Die Repos sind privat, weil darin mein Homelab beschrieben ist. Wie die Apps aussehen, zeigen die Screenshots darunter.</sub>
 
 <details>
 <summary><b>Screenshots von Root und Sudo</b></summary>
