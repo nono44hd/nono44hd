@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="64" viewBox="0 0 1280 64" role="img" aria-label="nono44hd, November 2026, NOEL(1)">
+  <defs>
+    <mask id="loecher">
+      <rect width="1280" height="64" fill="#fff"/>
+      <g fill="#000"><circle cx="26" cy="32" r="9"/><circle cx="1254" cy="32" r="9"/></g>
+    </mask>
+  </defs>
+  <style>.m { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, 'Courier New', monospace; }</style>
+  <g mask="url(#loecher)">
+    <rect width="1280" height="64" fill="#F4F1EA"/>
+    <g stroke="#CFC8B8" stroke-width="2" stroke-dasharray="4 6">
+      <line x1="56" y1="0" x2="56" y2="64"/><line x1="1224" y1="0" x2="1224" y2="64"/>
+    </g>
+  </g>
+  <g class="m" font-size="20" fill="#1A1A1A">
+    <text x="92" y="40">nono44hd</text>
+    <text x="640" y="40" text-anchor="middle" fill="#6B6457">November 2026</text>
+    <text x="1188" y="40" text-anchor="end" font-weight="700">NOEL(1)</text>
+  </g>
+</svg>
