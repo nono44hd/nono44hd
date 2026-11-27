@@ -81,7 +81,6 @@ flowchart TB
     classDef box fill:#1F1A2B,stroke:#2DD4BF,color:#F5F1FB
     classDef akzent fill:#2DD4BF,stroke:#2DD4BF,color:#0C0A12
     classDef geraet fill:#0C0A12,stroke:#F5C451,color:#F5F1FB
-    linkStyle default stroke:#8B80A8,stroke-width:1.5px
     style LAB fill:#120F1A,stroke:#2E2643,color:#ABA1C0
     style GH fill:#120F1A,stroke:#2E2643,color:#ABA1C0
 ```
