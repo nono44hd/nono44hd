@@ -27,7 +27,7 @@ $ fastfetch
   ║ ▄▄ ▄▄  ░░░░░░  ▐██▌ ║    Zweit-OS  Kali Linux · Windows 11
   ╟─────────────────────╢    Shell     fish
   ║ ▄▄ ▄▄  ░░░░░░  ▐██▌ ║    Homelab   Proxmox · OPNsense · TrueNAS
-  ╟─────────────────────╢    Apps      Root 1.4.2 · Sudo 0.38.3
+  ╟─────────────────────╢    Apps      Root 1.5.0 · Sudo 0.38.3
   ║ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ║    Hobbys    3D-Druck · Cosplay · Minecraft
   ╚═════════════════════╝
     ▀▀▀             ▀▀▀
@@ -45,7 +45,7 @@ $ fastfetch
 
 <a href="https://github.com/nono44hd/Root-Lernapp"><img src="assets/root-banner.svg" width="100%" alt="Root: Lern-App für die FISI-Abschlussprüfung" /></a>
 
-### [Root](https://github.com/nono44hd/Root-Lernapp) &nbsp;<img src="https://img.shields.io/badge/v1.4.2-B6F746?style=flat-square" alt="v1.4.2" />
+### [Root](https://github.com/nono44hd/Root-Lernapp) &nbsp;<img src="https://img.shields.io/badge/v1.5.0-B6F746?style=flat-square" alt="v1.5.0" />
 
 **Die Lern-App für die FISI-Abschlussprüfung.** Gebaut, weil ich sie selbst brauche.
 
@@ -131,6 +131,27 @@ bash install.sh   # neu starten, fertig
 ![Kali](https://img.shields.io/badge/Kali-0C0A12?style=flat-square&logo=kalilinux&logoColor=557C94)
 ![KDE](https://img.shields.io/badge/KDE_Plasma_6-0C0A12?style=flat-square&logo=kde&logoColor=1D99F3)
 ![PowerShell](https://img.shields.io/badge/PowerShell-0C0A12?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [DIY-Lab](https://github.com/nono44hd/DIY-Lab)
+
+**Werkbank statt Homelab:** Elektronik, 3D-Druck und Basteln, acht Projekte mit Drohnen ganz vorn.
+
+- Neptune 4 auf OpenNept4une, Filament-Spulen mit NFC-Tags und Spoolman
+- Eigenbau-Drohne mit ESP32, Roboter vom Otto bis zum Hexapod
+- KiCad und FreeCAD lernen, Cosplay drucken, Linux aufs Xiaomi Pad 5
+- Pi-hole fürs Heimnetz: erledigt
+
+![ESP32](https://img.shields.io/badge/ESP32-0C0A12?style=flat-square&logo=espressif&logoColor=E7352C)
+![Arduino](https://img.shields.io/badge/Arduino-0C0A12?style=flat-square&logo=arduino&logoColor=00979D)
+![Klipper](https://img.shields.io/badge/Klipper-0C0A12?style=flat-square&logo=klipper&logoColor=B12F36)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-0C0A12?style=flat-square&logo=freecad&logoColor=729FCF)
+![KiCad](https://img.shields.io/badge/KiCad-0C0A12?style=flat-square&logo=kicad&logoColor=314CB0)
+![Pi-hole](https://img.shields.io/badge/Pi--hole-0C0A12?style=flat-square&logo=pihole&logoColor=96060C)
 
 </td>
 </tr>
