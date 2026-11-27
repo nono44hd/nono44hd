@@ -49,7 +49,7 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 
 ```mermaid
 flowchart TB
-    DEV(["iPhone · iPad · Laptop"]):::geraet
+    DEV(["iPhone · iPad · Laptop<br/>über Twingate"]):::geraet
 
     subgraph LAB["Homelab · Proxmox"]
         CADDY["Caddy"]:::grau
@@ -59,19 +59,19 @@ flowchart TB
     end
 
     subgraph GH["GitHub · Postfächer"]
-        RQ["Root-Quellen"]:::box
-        SQ["Sudo-Quellen"]:::box
+        RQ["Root-Quellen<br/>Unterlagen ⇄ Lernpakete"]:::box
+        SQ["Sudo-Quellen<br/>Videotext ⇄ Rezepte"]:::box
     end
 
     AI(("Claude-Routine")):::akzent
 
-    DEV -->|Twingate| CADDY
+    DEV --> CADDY
     CADDY --> ROOT
     CADDY --> SUDO
     ROOT -.-> KI
     SUDO -.-> KI
-    ROOT <-->|"Unterlagen ⇄ Lernpakete"| RQ
-    SUDO <-->|"Videotext ⇄ Rezepte"| SQ
+    ROOT <--> RQ
+    SUDO <--> SQ
     RQ <--> AI
     SQ <--> AI
 
