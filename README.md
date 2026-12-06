@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <b>2 eigene Apps</b> &nbsp;·&nbsp; selbst gehostet &nbsp;·&nbsp; CachyOS mit KDE Plasma &nbsp;·&nbsp; AP2 geht vor
+  <b>3 eigene Apps</b> &nbsp;·&nbsp; selbst gehostet &nbsp;·&nbsp; CachyOS mit KDE Plasma &nbsp;·&nbsp; AP2 geht vor
 </p>
 
 <p align="center">
   <a href="#projekte"><b>Projekte</b></a> &nbsp;·&nbsp; <a href="#wie-es-zusammenhängt">Zusammenhang</a> &nbsp;·&nbsp; <a href="#homelab">Homelab</a> &nbsp;·&nbsp; <a href="#stack">Stack</a> &nbsp;·&nbsp; <a href="#gerade-dran">Gerade dran</a>
 </p>
 
-Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegration und baue nebenbei Apps, die ich selbst brauche, und hoste sie in meinem Homelab.
+Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegration und baue nebenbei Apps, die ich selbst brauche, und hoste sie in meinem Homelab: Root (Lernen), Sudo (Kochen) und die Lab-App für meine Bastelprojekte.
 
 > [!NOTE]
 > **Root und Sudo sind Geschwister.** Die Lern-App heißt Root, die Rezept-App Sudo, weil `sudo` nun mal `root` braucht. Beide teilen sich Unterbau, Server und Design-Regeln.
@@ -19,9 +19,10 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 
 | | Projekt | Stand | Worum es geht |
 | :---: | --- | --- | --- |
-| <img src="https://img.shields.io/badge/-%20-B6F746?style=flat-square" alt="" /> | **Root** | ![v1.5.0](https://img.shields.io/badge/v1.5.0-B6F746?style=flat-square) | Lern-App für die FISI-Abschlussprüfung: Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Probe-AP1 und Probe-AP2 |
-| <img src="https://img.shields.io/badge/-%20-4C8DFF?style=flat-square" alt="" /> | **Sudo** | ![v0.38.3](https://img.shields.io/badge/v0.38.3-4C8DFF?style=flat-square) | Aus Kochvideos werden Rezepte: Link rein, Rezept raus, mit Vorrat, Kochmodus und Wochenplan |
-| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | **DIY-Lab** | ![8 Projekte](https://img.shields.io/badge/8_Projekte-FF9F43?style=flat-square) | Werkbank: Neptune 4 mit Klipper, Eigenbau-Drohne mit ESP32, Roboter, KiCad und FreeCAD |
+| <img src="https://img.shields.io/badge/-%20-B6F746?style=flat-square" alt="" /> | **Root** | ![v1.5.0](https://img.shields.io/badge/v1.5.0-B6F746?style=flat-square) | Lern-App für die FISI-Abschlussprüfung: Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Probe-AP1 und Probe-AP2, offline als Web-App, Arbeitstage bis zur Prüfung |
+| <img src="https://img.shields.io/badge/-%20-4C8DFF?style=flat-square" alt="" /> | **Sudo** | ![v0.38.3](https://img.shields.io/badge/v0.38.3-4C8DFF?style=flat-square) | Aus Kochvideos werden Rezepte: Link rein, Rezept raus, mit Vorrat, Kochmodus und Wochenplan. Alle Funktionen für 1.0 sind gebaut, die Prüfrunde steht an |
+| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | **DIY-Lab** | ![9 Projekte](https://img.shields.io/badge/9_Projekte-FF9F43?style=flat-square) | Werkbank mit 9 Projekten: Neptune 4 mit Klipper und ESP32 mit Robotern sind aktiv, dazu Homelab, KiCad, FreeCAD, Smartglasses und Filament-RFID. Die Eigenbau-Drohne ruht vorerst. Fertig sind der Fire TV Stick und das Heimnetz mit Pi-hole |
+| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | **DIY Lab App** | ![E1 bis E4](https://img.shields.io/badge/E1_bis_E4_gebaut-FF9F43?style=flat-square) | Selbst gehostete App für Bestand, Projekte, Einkauf und Anleitungen: Svelte 5 als PWA, Fastify, SQLite. Mit Suche, lokaler KI und Claude-Anbindung über Vorschläge, die ich bestätige. Offen: Umzug vom Live-Dokument (E5) |
 | <img src="https://img.shields.io/badge/-%20-9D7BFF?style=flat-square" alt="" /> | **Design-Standard** | ![Plasma 6](https://img.shields.io/badge/Plasma_6-9D7BFF?style=flat-square) | Ein Befehl, und jeder Rechner sieht aus wie meiner: KDE Plasma 6 auf CachyOS und Kali, Installer für Windows 11 |
 
 <sub>Die Repos sind privat, weil darin mein Homelab beschrieben ist. Wie die Apps aussehen, zeigen die Screenshots darunter.</sub>
@@ -121,7 +122,8 @@ Für die schwere KI-Arbeit legen Root und Sudo einen Auftrag in ihr eigenes Quel
 | --- | --- |
 | **Ausbildung** | AP2 vorbereiten, die geht vor |
 | **Sudo** | Prüfrunde und Freigabe für Version 1.0 |
-| **Werkbank** | Neptune 4 auf OpenNept4une, danach die Eigenbau-Drohne |
+| **DIY Lab App** | Etappe E5: Umzug vom Live-Dokument, vorher von Hand testen |
+| **Werkbank** | Neptune 4 auf OpenNept4une, daneben ESP32 und Roboter; die Drohne ruht |
 
 
 <p align="center"><sub>nono44hd · Azubi FISI · gebaut auf CachyOS</sub></p>
