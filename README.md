@@ -12,41 +12,45 @@
 
 Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegration und baue nebenbei Apps, die ich selbst brauche, und hoste sie in meinem Homelab: **Root** zum Lernen, **Sudo** zum Kochen und **DIY Lab** für meine Werkbank.
 
-<p align="center">
-  <img src="assets/root-heute.png" width="23%" alt="Root am iPhone: der nächste Lernschritt vorn, darunter die Prüfungsreife" />
-  <img src="assets/root-quiz.png" width="23%" alt="Root: Schnell-Quiz mit Erklärung zur falschen Antwort" />
-  <img src="assets/sudo-rezept.png" width="23%" alt="Sudo am iPhone: Rezept Linsen-Dal mit Zutaten" />
-  <img src="assets/sudo-kochmodus.png" width="23%" alt="Sudo: Kochmodus mit 20-Minuten-Timer" />
-</p>
-
-<p align="center"><sub>Root und Sudo, Dezember 2026, mit Beispieldaten.</sub></p>
-
-> [!NOTE]
-> **Root und Sudo sind Geschwister.** Die Lern-App heißt Root, die Rezept-App Sudo, weil `sudo` nun mal `root` braucht. Beide teilen sich Unterbau, Server und Design-Regeln.
-
 ## Projekte
 
-| | Projekt | Stand | Worum es geht |
-| :---: | --- | --- | --- |
-| <img src="https://img.shields.io/badge/-%20-B6F746?style=flat-square" alt="" /> | **Root** | ![in Betrieb](https://img.shields.io/badge/in_Betrieb-B6F746?style=flat-square) | Lern-App für die FISI-Abschlussprüfung: Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Karteikarten, Crash Course und Probeprüfungen, offline als Web-App, fünf Stile zur Wahl |
-| <img src="https://img.shields.io/badge/-%20-4C8DFF?style=flat-square" alt="" /> | **Sudo** | ![in Betrieb](https://img.shields.io/badge/in_Betrieb-4C8DFF?style=flat-square) | Aus Kochvideos werden Rezepte: Link rein, Rezept raus, mit Vorrat, Kochmodus und Wochenplan, drei Stile zur Wahl. Vor 1.0 fehlt noch die Prüfrunde |
-| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | **DIY-Lab** | ![10 Projekte](https://img.shields.io/badge/10_Projekte-FF9F43?style=flat-square) | Werkbank mit 10 Projekten: Neptune 4 mit Klipper, ESP32 mit Robotern, Homelab und Linux auf dem Xiaomi Pad 5 sind aktiv, dazu kommen KiCad, FreeCAD, Smartglasses, Filament-RFID und ein Multitool im Eigenbau. Die Eigenbau-Drohne ruht vorerst. Fertig sind der Fire TV Stick und das Heimnetz mit Pi-hole |
-| <img src="https://img.shields.io/badge/-%20-FF9F43?style=flat-square" alt="" /> | **DIY Lab** (App) | ![In Betrieb](https://img.shields.io/badge/in_Betrieb-FF9F43?style=flat-square) | Selbst gehostete App für Bestand, Projekte, Einkauf und Anleitungen: Svelte 5 als PWA, Fastify, SQLite. Werkbank mit 3D-Modellen zum Antippen, lokale KI und Claude, deren Vorschläge ich bestätige. Seit Dezember 2026 die Quelle für alle Projekte |
-| <img src="https://img.shields.io/badge/-%20-9D7BFF?style=flat-square" alt="" /> | **Design-Standard** | ![Plasma 6](https://img.shields.io/badge/Plasma_6-9D7BFF?style=flat-square) | Ein Befehl, und jeder Rechner sieht aus wie meiner: KDE Plasma 6 auf CachyOS und Kali, Installer für Windows 11 |
+<p align="center">
+  <img src="assets/karte-root.webp" width="32%" alt="Root, Lernen für die Abschlussprüfung: Thema Subnetting auf Level 12 und ein Quiz mit Erklärung">
+  <img src="assets/karte-sudo.webp" width="32%" alt="Sudo, aus Kochvideos werden Rezepte: Rezept Linsen-Dal und Kochmodus mit Timer">
+  <img src="assets/karte-lab.webp" width="32%" alt="DIY Lab, alles für die Werkbank: Projektübersicht und Werkbank mit Schritten">
+</p>
 
-<sub>Die Repos sind privat, weil darin mein Homelab beschrieben ist. Wie die Apps aussehen, zeigen die Screenshots.</sub>
+| App | Was sie kann | Aussehen |
+| --- | --- | --- |
+| **Root** | Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Karteikarten, Crash Course und Probeprüfungen | fünf Stile |
+| **Sudo** | Link rein, Rezept raus. Mit Vorrat, Kochmodus, Wochenplan und Einkaufsliste | drei Stile |
+| **DIY Lab** | Projekte, Bestand, Einkauf und Anleitungen, Schritt für Schritt am Basteltisch, mit 3D-Modellen | drei Stile |
+
+Alle drei laufen in meinem Homelab, als Web-App auf Handy und Laptop: **Svelte 5, Fastify und SQLite**. Eine lokale KI hilft mit, Claude nur dort, wo ich es will.
+
+> [!NOTE]
+> **Root und Sudo sind Geschwister.** Die Lern-App heißt Root, die Rezept-App Sudo, weil `sudo` nun mal `root` braucht.
 
 <p align="center">
   <img src="assets/lab-werkbank.png" width="100%" alt="DIY Lab, Werkbank: links die Schritte, rechts ein Steckbrett mit ESP32, Ultraschallsensor und Joystick als 3D-Modell mit nummerierten Teilen" />
 </p>
+
+Dazu kommen:
+
+| Repo | Worum es geht |
+| --- | --- |
+| **DIY-Lab** | Code, Configs und CAD zu 10 Bastelprojekten: Neptune 4 mit Klipper, ESP32 und Roboter, Homelab und Linux auf dem Xiaomi Pad 5 sind aktiv. Geplant sind Smartglasses, Filament-RFID, ein Multitool im Eigenbau und mehr. |
+| **Design-Standard** | Ein Befehl, und jeder Rechner sieht aus wie meiner: KDE Plasma 6 auf CachyOS und Kali, dazu ein Installer für Windows 11. |
+
+<sub>Die Repos sind privat, weil darin mein Homelab beschrieben ist. Screenshots vom Dezember 2026, Root und Sudo mit Beispieldaten.</sub>
 
 <details>
 <summary><b>Mehr Screenshots von Root und Sudo</b></summary>
 <br/>
 
 <p align="center">
+  <img src="assets/root-heute.png" width="23%" alt="Root: der nächste Lernschritt vorn, darunter die Prüfungsreife" />
   <img src="assets/root-lernen.png" width="23%" alt="Root: Lernen mit Training und Themenliste" />
-  <img src="assets/root-thema.png" width="23%" alt="Root: Thema Subnetting, Level 12 von 20" />
   <img src="assets/sudo-rezepte.png" width="23%" alt="Sudo: Rezepte mit Vorschlag des Tages und Kochbüchern" />
   <img src="assets/sudo-kochen.png" width="23%" alt="Sudo: Ideen aus dem eigenen Vorrat" />
 </p>
