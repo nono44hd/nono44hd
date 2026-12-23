@@ -16,15 +16,15 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 
 <p align="center">
   <img src="assets/karte-root.webp" width="32%" alt="Root, Lernen für die Abschlussprüfung: Thema Subnetting auf Level 12 und ein Quiz mit Erklärung">
-  <img src="assets/karte-sudo.webp" width="32%" alt="Sudo, aus Kochvideos werden Rezepte: Rezept Linsen-Dal und Kochmodus mit Timer">
-  <img src="assets/karte-lab.webp" width="32%" alt="DIY Lab, alles für die Werkbank: Projektübersicht und Werkbank mit Schritten">
+  <img src="assets/karte-sudo.webp" width="32%" alt="Sudo, aus Kochvideos werden Rezepte: Vorschlag des Tages als Karteikarte und Kochmodus mit Timer">
+  <img src="assets/karte-lab.webp" width="32%" alt="DIY Lab, alles für die Werkbank: Projekte als Schubladen und Werkbank mit Schritten">
 </p>
 
 | App | Was sie kann | Aussehen |
 | --- | --- | --- |
 | **Root** | Lernplan rückwärts vom Prüfungsdatum, 20 Level pro Thema, Karteikarten, Crash Course und Probeprüfungen | fünf Stile |
-| **Sudo** | Link rein, Rezept raus. Mit Vorrat, Kochmodus, Wochenplan und Einkaufsliste | drei Stile |
-| **DIY Lab** | Projekte, Bestand, Einkauf und Anleitungen, Schritt für Schritt am Basteltisch, mit 3D-Modellen | drei Stile |
+| **Sudo** | Link rein, Rezept raus. Mit Vorrat, Kochmodus, Wochenplan und Einkaufsliste | fünf Stile |
+| **DIY Lab** | Projekte, Bestand, Einkauf und Anleitungen, Schritt für Schritt am Basteltisch, mit 3D-Modellen | fünf Stile |
 
 Alle drei laufen in meinem Homelab, als Web-App auf Handy und Laptop: **Svelte 5, Fastify und SQLite**. Eine lokale KI hilft mit, Claude nur dort, wo ich es will.
 
@@ -42,7 +42,7 @@ Dazu kommen:
 | **DIY-Lab** | Code, Configs und CAD zu 10 Bastelprojekten: Neptune 4 mit Klipper, ESP32 und Roboter, Homelab und Linux auf dem Xiaomi Pad 5 sind aktiv. Geplant sind Smartglasses, Filament-RFID, ein Multitool im Eigenbau und mehr. |
 | **Design-Standard** | Ein Befehl, und jeder Rechner sieht aus wie meiner: KDE Plasma 6 auf CachyOS und Kali, dazu ein Installer für Windows 11. |
 
-<sub>Die Repos sind privat, weil darin mein Homelab beschrieben ist. Screenshots vom Dezember 2026, Root und Sudo mit Beispieldaten.</sub>
+<sub>Die Repos sind privat, weil darin mein Homelab beschrieben ist. Screenshots vom Dezember 2026, mit Beispieldaten.</sub>
 
 <details>
 <summary><b>Mehr Screenshots von Root und Sudo</b></summary>
@@ -51,7 +51,7 @@ Dazu kommen:
 <p align="center">
   <img src="assets/root-heute.png" width="23%" alt="Root: der nächste Lernschritt vorn, darunter die Prüfungsreife" />
   <img src="assets/root-lernen.png" width="23%" alt="Root: Lernen mit Training und Themenliste" />
-  <img src="assets/sudo-rezepte.png" width="23%" alt="Sudo: Rezepte mit Vorschlag des Tages und Kochbüchern" />
+  <img src="assets/sudo-rezepte.png" width="23%" alt="Sudo: Rezepte mit dem Vorschlag des Tages als Karteikarte" />
   <img src="assets/sudo-kochen.png" width="23%" alt="Sudo: Ideen aus dem eigenen Vorrat" />
 </p>
 
@@ -132,7 +132,7 @@ Das meiste macht die lokale KI. Braucht eine App Claude, läuft das über ihr ei
 | --- | --- |
 | **Systeme** | ![CachyOS](https://img.shields.io/badge/CachyOS-16121F?style=flat-square&logo=archlinux&logoColor=1793D1) ![Kali](https://img.shields.io/badge/Kali-16121F?style=flat-square&logo=kalilinux&logoColor=557C94) ![Proxmox](https://img.shields.io/badge/Proxmox-16121F?style=flat-square&logo=proxmox&logoColor=E57000) ![OPNsense](https://img.shields.io/badge/OPNsense-16121F?style=flat-square&logo=opnsense&logoColor=D94F00) ![TrueNAS](https://img.shields.io/badge/TrueNAS-16121F?style=flat-square&logo=truenas&logoColor=0095D5) ![Docker](https://img.shields.io/badge/Docker-16121F?style=flat-square&logo=docker&logoColor=2496ED) ![Caddy](https://img.shields.io/badge/Caddy-16121F?style=flat-square&logo=caddy&logoColor=1F88C0) |
 | **Code** | ![TypeScript](https://img.shields.io/badge/TypeScript-16121F?style=flat-square&logo=typescript&logoColor=3178C6) ![Svelte](https://img.shields.io/badge/Svelte-16121F?style=flat-square&logo=svelte&logoColor=FF3E00) ![Node.js](https://img.shields.io/badge/Node.js-16121F?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Python](https://img.shields.io/badge/Python-16121F?style=flat-square&logo=python&logoColor=FFD43B) ![SQLite](https://img.shields.io/badge/SQLite-16121F?style=flat-square&logo=sqlite&logoColor=4FC3F7) ![Claude](https://img.shields.io/badge/Claude-16121F?style=flat-square&logo=claude&logoColor=D97757) |
-| **Werkbank** | ![ESP32](https://img.shields.io/badge/ESP32-16121F?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-16121F?style=flat-square&logo=arduino&logoColor=00979D) ![Klipper](https://img.shields.io/badge/Klipper-16121F?style=flat-square&logo=klipper&logoColor=B12F36) ![FreeCAD](https://img.shields.io/badge/FreeCAD-16121F?style=flat-square&logo=freecad&logoColor=729FCF) ![KiCad](https://img.shields.io/badge/KiCad-16121F?style=flat-square&logo=kicad&logoColor=6B8DE3) |
+| **Werkbank** | ![ESP32](https://img.shields.io/badge/ESP32-16121F?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-16121F?style=flat-square&logo=arduino&logoColor=00979D) ![Klipper](https://img.shields.io/badge/Klipper-16121F?style=flat-square&logo=klipper&logoColor=B12F36) ![Fusion](https://img.shields.io/badge/Fusion-16121F?style=flat-square&logo=autodesk&logoColor=FF6B00) |
 
 ## Gerade dran
 
