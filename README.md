@@ -102,6 +102,7 @@ flowchart TB
     classDef geraet fill:#0C0A12,stroke:#F5C451,color:#F5F1FB
     style LAB fill:#120F1A,stroke:#2E2643,color:#ABA1C0
     style GH fill:#120F1A,stroke:#2E2643,color:#ABA1C0
+    linkStyle default stroke:#8B82A6
 ```
 
 Das meiste macht die lokale KI. Braucht eine App Claude, läuft das über ihr eigenes Postfach-Repo: Die App legt etwas ab, Claude schreibt das Ergebnis zurück, die App holt es ab und prüft es.
@@ -135,6 +136,8 @@ Das meiste macht die lokale KI. Braucht eine App Claude, läuft das über ihr ei
 | **Werkbank** | ![ESP32](https://img.shields.io/badge/ESP32-16121F?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-16121F?style=flat-square&logo=arduino&logoColor=00979D) ![Klipper](https://img.shields.io/badge/Klipper-16121F?style=flat-square&logo=klipper&logoColor=B12F36) ![Fusion](https://img.shields.io/badge/Fusion-16121F?style=flat-square&logo=autodesk&logoColor=FF6B00) |
 
 ## Gerade dran
+
+<sub>Stand: Dezember 2026</sub>
 
 | Bereich | Als Nächstes |
 | --- | --- |
