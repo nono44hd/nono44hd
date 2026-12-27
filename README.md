@@ -1,9 +1,5 @@
 <p align="center">
-  <img src=".github/readme/banner.svg" alt="Noel, nono44hd: Azubi Fachinformatiker Systemintegration. Homelab, eigene Apps, 3D-Druck und Elektronik." width="100%">
-</p>
-
-<p align="center">
-  <b>3 eigene Apps</b> &nbsp;·&nbsp; selbst gehostet &nbsp;·&nbsp; CachyOS mit KDE Plasma &nbsp;·&nbsp; AP2 geht vor
+  <img src=".github/readme/banner.png" alt="Noel baut Apps, die er selbst braucht: Root zum Lernen, Sudo zum Kochen und DIY Lab zum Basteln" width="100%">
 </p>
 
 <p align="center">
@@ -15,9 +11,9 @@ Hi, ich bin Noel. Ich mache eine Ausbildung zum Fachinformatiker Systemintegrati
 ## Projekte
 
 <p align="center">
-  <img src="assets/karte-root.webp" width="32%" alt="Root, Lernen für die Abschlussprüfung: Thema Subnetting auf Level 12 und ein Quiz mit Erklärung">
-  <img src="assets/karte-sudo.webp" width="32%" alt="Sudo, aus Kochvideos werden Rezepte: Vorschlag des Tages als Karteikarte und Kochmodus mit Timer">
-  <img src="assets/karte-lab.webp" width="32%" alt="DIY Lab, alles für die Werkbank: Projekte als Schubladen und Werkbank mit Schritten">
+  <img src=".github/readme/karte-root.png" width="32%" alt="Root, Lernen für die Prüfung: Heute und das Thema Subnetting auf Level 12">
+  <img src=".github/readme/karte-sudo.png" width="32%" alt="Sudo, aus Kochvideos werden Rezepte: Vorschlag des Tages und Ideen aus dem Vorrat">
+  <img src=".github/readme/karte-lab.png" width="32%" alt="DIY Lab: Werkbank mit den Schritten zu ESP32, Arduino und Roboter">
 </p>
 
 | App | Was sie kann | Aussehen |
@@ -50,7 +46,7 @@ Dazu kommen:
 
 <p align="center">
   <img src="assets/root-heute.png" width="23%" alt="Root: der nächste Lernschritt vorn, darunter die Prüfungsreife" />
-  <img src="assets/root-lernen.png" width="23%" alt="Root: Lernen mit Training und Themenliste" />
+  <img src="assets/root-lernen.png" width="23%" alt="Root: Thema Subnetting mit Level und nächstem Schritt" />
   <img src="assets/sudo-rezepte.png" width="23%" alt="Sudo: Rezepte mit dem Vorschlag des Tages als Karteikarte" />
   <img src="assets/sudo-kochen.png" width="23%" alt="Sudo: Ideen aus dem eigenen Vorrat" />
 </p>
@@ -93,16 +89,16 @@ flowchart TB
     SQ <--> AI
     DQ <--> AI
 
-    classDef root fill:#16121F,stroke:#B6F746,stroke-width:2px,color:#F5F1FB
-    classDef sudo fill:#16121F,stroke:#4C8DFF,stroke-width:2px,color:#F5F1FB
-    classDef lab fill:#16121F,stroke:#FF9F43,stroke-width:2px,color:#F5F1FB
-    classDef grau fill:#16121F,stroke:#2E2643,color:#F5F1FB
-    classDef box fill:#1F1A2B,stroke:#2DD4BF,color:#F5F1FB
-    classDef akzent fill:#2DD4BF,stroke:#2DD4BF,color:#0C0A12
-    classDef geraet fill:#0C0A12,stroke:#F5C451,color:#F5F1FB
-    style LAB fill:#120F1A,stroke:#2E2643,color:#ABA1C0
-    style GH fill:#120F1A,stroke:#2E2643,color:#ABA1C0
-    linkStyle default stroke:#8B82A6
+    classDef root fill:#14161d,stroke:#b5f03c,stroke-width:2px,color:#f2f4f8
+    classDef sudo fill:#14161d,stroke:#66e8c8,stroke-width:2px,color:#f2f4f8
+    classDef lab fill:#14161d,stroke:#5aa9ff,stroke-width:2px,color:#f2f4f8
+    classDef grau fill:#14161d,stroke:#2c3040,color:#f2f4f8
+    classDef box fill:#1c1f29,stroke:#ffd23f,color:#f2f4f8
+    classDef akzent fill:#ffd23f,stroke:#ffd23f,color:#0d0f16
+    classDef geraet fill:#0d0f16,stroke:#7b8399,color:#f2f4f8
+    style LAB fill:#0d0f16,stroke:#2c3040,color:#a2a9ba
+    style GH fill:#0d0f16,stroke:#2c3040,color:#a2a9ba
+    linkStyle default stroke:#7b8399
 ```
 
 Das meiste macht die lokale KI. Braucht eine App Claude, läuft das über ihr eigenes Postfach-Repo: Die App legt etwas ab, Claude schreibt das Ergebnis zurück, die App holt es ab und prüft es.
@@ -131,9 +127,9 @@ Das meiste macht die lokale KI. Braucht eine App Claude, läuft das über ihr ei
 
 | Bereich | Werkzeuge |
 | --- | --- |
-| **Systeme** | ![CachyOS](https://img.shields.io/badge/CachyOS-16121F?style=flat-square&logo=archlinux&logoColor=1793D1) ![Kali](https://img.shields.io/badge/Kali-16121F?style=flat-square&logo=kalilinux&logoColor=557C94) ![Proxmox](https://img.shields.io/badge/Proxmox-16121F?style=flat-square&logo=proxmox&logoColor=E57000) ![OPNsense](https://img.shields.io/badge/OPNsense-16121F?style=flat-square&logo=opnsense&logoColor=D94F00) ![TrueNAS](https://img.shields.io/badge/TrueNAS-16121F?style=flat-square&logo=truenas&logoColor=0095D5) ![Docker](https://img.shields.io/badge/Docker-16121F?style=flat-square&logo=docker&logoColor=2496ED) ![Caddy](https://img.shields.io/badge/Caddy-16121F?style=flat-square&logo=caddy&logoColor=1F88C0) |
-| **Code** | ![TypeScript](https://img.shields.io/badge/TypeScript-16121F?style=flat-square&logo=typescript&logoColor=3178C6) ![Svelte](https://img.shields.io/badge/Svelte-16121F?style=flat-square&logo=svelte&logoColor=FF3E00) ![Node.js](https://img.shields.io/badge/Node.js-16121F?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Python](https://img.shields.io/badge/Python-16121F?style=flat-square&logo=python&logoColor=FFD43B) ![SQLite](https://img.shields.io/badge/SQLite-16121F?style=flat-square&logo=sqlite&logoColor=4FC3F7) ![Claude](https://img.shields.io/badge/Claude-16121F?style=flat-square&logo=claude&logoColor=D97757) |
-| **Werkbank** | ![ESP32](https://img.shields.io/badge/ESP32-16121F?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-16121F?style=flat-square&logo=arduino&logoColor=00979D) ![Klipper](https://img.shields.io/badge/Klipper-16121F?style=flat-square&logo=klipper&logoColor=B12F36) ![Fusion](https://img.shields.io/badge/Fusion-16121F?style=flat-square&logo=autodesk&logoColor=FF6B00) |
+| **Systeme** | ![CachyOS](https://img.shields.io/badge/CachyOS-14161d?style=flat-square&logo=archlinux&logoColor=1793D1) ![Kali](https://img.shields.io/badge/Kali-14161d?style=flat-square&logo=kalilinux&logoColor=557C94) ![Proxmox](https://img.shields.io/badge/Proxmox-14161d?style=flat-square&logo=proxmox&logoColor=E57000) ![OPNsense](https://img.shields.io/badge/OPNsense-14161d?style=flat-square&logo=opnsense&logoColor=D94F00) ![TrueNAS](https://img.shields.io/badge/TrueNAS-14161d?style=flat-square&logo=truenas&logoColor=0095D5) ![Docker](https://img.shields.io/badge/Docker-14161d?style=flat-square&logo=docker&logoColor=2496ED) ![Caddy](https://img.shields.io/badge/Caddy-14161d?style=flat-square&logo=caddy&logoColor=1F88C0) |
+| **Code** | ![TypeScript](https://img.shields.io/badge/TypeScript-14161d?style=flat-square&logo=typescript&logoColor=3178C6) ![Svelte](https://img.shields.io/badge/Svelte-14161d?style=flat-square&logo=svelte&logoColor=FF3E00) ![Node.js](https://img.shields.io/badge/Node.js-14161d?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Python](https://img.shields.io/badge/Python-14161d?style=flat-square&logo=python&logoColor=FFD43B) ![SQLite](https://img.shields.io/badge/SQLite-14161d?style=flat-square&logo=sqlite&logoColor=4FC3F7) ![Claude](https://img.shields.io/badge/Claude-14161d?style=flat-square&logo=claude&logoColor=D97757) |
+| **Werkbank** | ![ESP32](https://img.shields.io/badge/ESP32-14161d?style=flat-square&logo=espressif&logoColor=E7352C) ![Arduino](https://img.shields.io/badge/Arduino-14161d?style=flat-square&logo=arduino&logoColor=00979D) ![Klipper](https://img.shields.io/badge/Klipper-14161d?style=flat-square&logo=klipper&logoColor=B12F36) ![Fusion](https://img.shields.io/badge/Fusion-14161d?style=flat-square&logo=autodesk&logoColor=FF6B00) |
 
 ## Gerade dran
 
